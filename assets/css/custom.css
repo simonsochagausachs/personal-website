@@ -1,0 +1,40 @@
+article .min-w-0.max-w-fit {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1024px;
+}
+
+@media (min-width: 1024px) {
+  .max-w-prose {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1024px;
+  }
+}
+
+.article-link--simple {
+  border: none !important;
+  background-color: var(--color-neutral-100);
+}
+
+table td {
+  vertical-align: middle;
+}
+
+.min-h-\[148px\] {
+  min-height: 90px !important;
+}
+
+.about-photo {
+  width: 300px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  object-fit: cover;
+  align-self: stretch;
+}
+
+@media (max-width: 768px) {
+  .about-photo {
+    display: none;
+  }
+}

@@ -1,0 +1,32 @@
+[[main]]
+name = "About Me"
+pageRef = "aboutme"
+weight = 10
+
+[[main]]
+name = "Projects"
+pageRef = "projects"
+weight = 20
+
+[[main]]
+name = "Resume"
+pageRef = "Resume"
+weight = 30
+
+[[main]]
+identifier = "email"
+pre = "email"
+url = "mailto:simon.socha.g@gmail.com"
+weight = 40
+
+[[main]]
+identifier = "linkedin"
+pre = "linkedin"
+url = "https://www.linkedin.com/in/simon-socha-gausachs-eit-19b087342/"
+weight = 50
+
+[[footer]]
+name = "Image Credit"
+pageRef = "credit"
+identifier = "ftTIFyweKC"
+weight = 9_999

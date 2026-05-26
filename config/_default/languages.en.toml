@@ -1,0 +1,27 @@
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "Simon Socha Gausachs"
+
+[params]
+displayName = "EN"
+isoCode = "en"
+rtl = false
+description = "Simon Socha Gausachs Website"
+dateFormat = "2 January 2006"
+copyright = ""
+logo = "-"
+secondaryLogo = "logo.png"
+
+[[params.author.links]]
+email = "mailto:simon.socha.g@gmail.com"
+
+[[params.author.links]]
+linkedin = "https://www.linkedin.com/in/simon-socha-gausachs-eit-19b087342/"
+
+["params.author"]
+name = "Simon Socha Gausachs"
+email = "simon.socha.g@gmail.com"
+headline = "Chemical Engineering Graduate"
+bio = "Chemical Engineering Graduate"
+image = "logo.png"
