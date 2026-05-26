@@ -20,7 +20,7 @@ The reactor is a fixed bed with two packed sections in series. The first section
 
 This arrangement lets both reactions happen simultaneously in a single vessel: the WGS reaction produces H₂ and CO₂, and the sorbent immediately captures the CO₂ downstream, keeping the product stream clean and shifting the reaction equilibrium further toward completion.
 
-*(Insert reactor schematic)*
+{{< figure src="reactor-schematic.png" alt="Fixed Bed Reactor for Combined WGS and CO₂ Separation" caption="Fixed Bed Reactor for Combined WGS and CO₂ Separation" >}}
 
 ---
 
@@ -28,9 +28,9 @@ This arrangement lets both reactions happen simultaneously in a single vessel: t
 
 The system was modeled in MATLAB by solving the coupled differential equations governing each species' concentration over time. Outlet concentrations were integrated to track the cumulative moles of CO and H₂ accumulating in the buffer tank, and the CO:H₂ ratio was monitored until it hit the 1:3 target.
 
-*(Insert concentration vs. time plot)*
+{{< figure src="concentration-time-plot.png" alt="Change in Outlet Concentration of CO, H₂O, CO₂, and H₂ Over Time" caption="Change in Outlet Concentration of CO, H₂O, CO₂, and H₂ Over Time" >}}
 
-*(Insert CO:H₂ ratio vs. time plot)*
+{{< figure src="ratio-plot.png" alt="Ratio of Total CO:H₂ With Respect to Time" caption="Ratio of Total CO:H₂ With Respect to Time" >}}
 
 The target ratio is reached at approximately 91 seconds, giving a clear operational switching point between the adsorption and desorption phases.
 

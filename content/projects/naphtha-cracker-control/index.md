@@ -46,20 +46,22 @@ After testing several approaches, a feedback + feedforward combination proved to
 
 Hardware: 2 transmitters, 2 controllers, 1 control valve.
 
-*(Insert reactor temperature control schematic)*
+{{< figure src="temperature-control.png" alt="Reactor Temperature Control Schematic" caption="Reactor Temperature Control Schematic" >}}
 
 ---
 
 ## Control Loop 2: Excess Oxygen
 
-For excess O₂, the objective is to stay above 9% while keeping the setpoint as low as possible — a lower setpoint means less excess air burned, which means more profit. The best strategy we found was a **cascade ratio control scheme**.
+For excess O₂, the objective is to stay above 9% while keeping the setpoint as low as possible — a lower setpoint means less excess air burned, which means more profit. The best strategy we found was a cascade ratio control scheme.
 
 - Inner loop: PID flow controller on the air flow.
 - Outer loop: Variable ratio controller between fuel and air flow, with a PID controller on the excess oxygen that adjusts the ratio setpoint based on measured O₂ levels.
 
 Hardware: 3 transmitters, 2 controllers, 1 control valve.
 
-*(Insert excess O₂ control schematic)*
+{{< figure src="o2-control.png" alt="Excess O₂ Control Schematic" caption="Excess O₂ Control Schematic" >}}
+
+{{< figure src="overall-control.png" alt="Overall Control Schematic" caption="Overall Control Schematic" >}}
 
 ---
 
@@ -67,7 +69,7 @@ Hardware: 3 transmitters, 2 controllers, 1 control valve.
 
 The full control strategy was implemented in MATLAB Simulink. The fuel valve control loop sits at the top of the model and the air valve control loop at the bottom, with both interacting through the naphtha cracker plant model.
 
-*(Insert Simulink model screenshot)*
+{{< figure src="simulink-model.png" alt="Simulink Model Implementation" caption="Simulink Model Implementation" >}}
 
 ---
 
@@ -79,9 +81,9 @@ The final control system performed well across all objectives:
 - Excess O₂ never dropped below 9%, satisfying the safety constraint. Fluctuations were larger than those seen on the temperature side, oscillating roughly between 10% and 15%, with a maximum of about 16.5%.
 - Daily operating profit: $25,888.44
 
-*(Insert reactor temperature plot)*
+{{< figure src="temperature-graph.png" alt="Reactor Temperature Simulation Plot" caption="Reactor Temperature Simulation Plot" >}}
 
-*(Insert excess O₂ plot)*
+{{< figure src="o2-graph.png" alt="Excess O₂ Simulation Plot" caption="Excess O₂ Simulation Plot" >}}
 
 ---
 
