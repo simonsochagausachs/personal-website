@@ -63,7 +63,7 @@ August 2021 – December 2025
 
 *July – August 2022*
 
-- Developed an Excel/VBA tool to calculate daily feed rates for four anaerobic digesters during startup, based on lab results using mass balance calculations and recommended operating ranges. ([Project Article](/projects/anaerobic-digestion))
+- Developed an Excel/VBA tool to calculate daily feed rates for four anaerobic digesters during startup, based on lab results using mass balance calculations and recommended operating ranges. ([Project Article](/projects/anaerobic-startup))
 - Validated and updated contents of valve, pipe, and equipment schedules by cross-referencing P&IDs and mechanical drawings.
 - Collaborated on an interdisciplinary review for a 4,800 cfs stormwater pump station and reservoir project.
 - Troubleshot a pump station hydraulic model in Pipe-Flo to determine deviations against field operating data.
