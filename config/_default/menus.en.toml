@@ -16,7 +16,7 @@ weight = 30
 [[main]]
 identifier = "email"
 pre = "email"
-url = "mailto:simon.socha.g@gmail.com"
+url = "mailto:contact@simonsocha.com"
 weight = 40
 
 [[main]]

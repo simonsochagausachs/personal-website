@@ -13,7 +13,7 @@ draft: false
 <div style="text-align:center;">
 
 # Simon Socha Gausachs, EIT
-Odessa, FL | (813) 682-8990 | simon1@usf.edu
+Odessa, FL | (813) 682-8990 | contact@simonsocha.com
 
 </div>
 
